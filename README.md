@@ -16,7 +16,7 @@ I'm a passionate **Software Engineering Student** driven by the logic behind sof
 - 🎓 Currently studying **Software & Intelligent Systems** at **ENSAM Meknès**.
 - 🛠️ Specializing in **Backend Development**, **Microservices**, and **Software Architecture**.
 - 🎮 Self-taught **Game Developer** using **Godot Engine** and **Pixel Artist**.
-- 🔍 Currently seeking a **Backend Developer Internship** for Summer 2026.
+- 🔍 Currently seeking a final year internship for early 2027.
 
 ---
 
