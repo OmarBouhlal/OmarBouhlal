@@ -20,11 +20,6 @@ I'm a passionate **Software Engineering Student** driven by the logic behind sof
 
 ---
 
-Perfect. The table method is the most reliable way to ensure your profile looks clean and professional across all devices (desktop and mobile).
-
-Here is the complete, formatted Languages and Tools section for your profile. I've used h4 tags for consistent centering and organized everything into dedicated rows.
-HTML
-
 ### 🛠️ Languages and Tools
 
 <h4 align="center">Languages</h4>
